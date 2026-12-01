@@ -1553,7 +1553,17 @@ html.dark {
 }
 .footer__row {
   display: grid;
-  grid-template-columns: 1.4fr repeat(3, 1fr) 1.2fr;
+  grid-template-columns: 2fr 1.3fr 1fr 1fr 1.5fr;
+  gap: 60px;
+}
+.footer__desc {
+  margin-top: 30px;
+  font-size: 1.5rem;
+  line-height: 1.4;
+}
+.footer__help-text {
+  margin-top: 40px;
+  font-size: 1.4rem;
 }
 .footer__heading {
   text-transform: uppercase;
@@ -1565,18 +1575,45 @@ html.dark {
 }
 .footer__link, .footer__text {
   padding: 8px 0;
+  font-size: 1.5rem;
+  line-height: 1.4;
+}
+.footer__text {
+  color: #6e6d74;
 }
 .footer__link {
   display: inline-block;
-  font-size: 1.5rem;
-  font-weight: 500;
 }
 .footer__link:hover {
   color: #0071dc;
   text-decoration: underline;
 }
 .footer__label {
+  padding-top: 8px;
+  margin-top: 8px;
   font-weight: 500;
+}
+.footer__form {
+  padding: 16px 0;
+  display: flex;
+  gap: 10px;
+}
+.footer__input {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 2px solid #d2d1d6;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+.footer__input::placeholder {
+  font-weight: 400;
+}
+.footer__bottom {
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .logo {

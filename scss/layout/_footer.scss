@@ -3,11 +3,22 @@
     margin-top: 60px;
     padding: 60px 0;
 
-    
-
     &__row {
         display: grid;
-        grid-template-columns: 1.4fr repeat(3, 1fr) 1.2fr;
+        grid-template-columns: 2fr 1.3fr 1fr 1fr 1.5fr;
+        gap: 60px;
+    }
+
+    &__desc {
+        margin-top: 30px;
+        font-size: 1.5rem;
+        line-height: 1.4;
+    }
+
+    &__help-text {
+        margin-top: 40px;
+        font-size: 1.4rem;
+
     }
 
     &__heading {
@@ -23,13 +34,17 @@
     &__link,
     &__text {
         padding: 8px 0;
+        font-size: 1.5rem;
+        line-height: 1.4;
+    }
+
+    &__text {
+        color: #6e6d74;
     }
 
     &__link {
         display: inline-block;
-        font-size: 1.5rem;
-        font-weight: 500;
-        
+
         &:hover {
             color: #0071dc;
             text-decoration: underline;
@@ -37,6 +52,34 @@
     }
 
     &__label {
+        padding-top: 8px;
+        margin-top: 8px;
         font-weight: 500;
+    }
+
+    &__form {
+        padding: 16px 0;
+        display: flex;
+        gap: 10px;
+    }
+
+    &__input {
+        width: 100%;
+        padding: 8px 12px;
+        border-radius: 6px;
+        border: 2px solid #d2d1d6;
+        font-size: 1.5rem;
+        font-weight: 500;
+
+        &::placeholder {
+            font-weight: 400;
+        }
+    }
+
+    &__bottom {
+        margin-top: 50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
     }
 }
