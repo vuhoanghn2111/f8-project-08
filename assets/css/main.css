@@ -1553,7 +1553,7 @@ html.dark {
 }
 .footer__row {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: 1.4fr repeat(3, 1fr) 1.2fr;
 }
 .footer__heading {
   text-transform: uppercase;

@@ -3,12 +3,11 @@
     margin-top: 60px;
     padding: 60px 0;
 
-    &__inner {
-    }
+    
 
     &__row {
         display: grid;
-        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: 1.4fr repeat(3, 1fr) 1.2fr;
     }
 
     &__heading {
