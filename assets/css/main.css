@@ -1615,6 +1615,45 @@ html.dark {
   justify-content: space-between;
   align-items: center;
 }
+.footer__socials {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.footer__social-link {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  filter: grayscale(50%);
+  transition: translate, filter;
+  transition-duration: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.footer__social-link--facebook {
+  background: #4863a9;
+}
+.footer__social-link--youtube {
+  background: #f00;
+}
+.footer__social-link--tiktok {
+  background: #000;
+}
+.footer__social-link--x {
+  background: #000;
+}
+.footer__social-link--linkedin {
+  background: #2f71ab;
+}
+.footer__social-link:hover {
+  filter: grayscale(0%);
+  translate: 0 -5px;
+}
+.footer__social-icon {
+  filter: brightness(0) saturate(100%) invert(98%) sepia(3%) saturate(350%) hue-rotate(33deg) brightness(113%) contrast(100%);
+  width: 14px;
+}
 
 .logo {
   display: flex;

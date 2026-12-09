@@ -18,7 +18,6 @@
     &__help-text {
         margin-top: 40px;
         font-size: 1.4rem;
-
     }
 
     &__heading {
@@ -81,5 +80,50 @@
         display: flex;
         justify-content: space-between;
         align-items: center;
+    }
+    &__socials {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    &__social-link {
+        width: 32px;
+        height: 32px;
+        border-radius: 6px;
+        filter: grayscale(50%);
+        transition: translate, filter;
+        transition-duration: 0.3s;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        &--facebook {
+            background: #4863a9;
+        }
+        &--youtube {
+            background: #f00;
+        }
+        &--tiktok {
+            background: #000;
+        }
+        &--x {
+            background: #000;
+        }
+        &--linkedin {
+            background: #2f71ab;
+        }
+
+        &:hover {
+            filter: grayscale(0%);
+            translate: 0 -5px;
+        }
+    }
+
+    &__social-icon {
+        filter: brightness(0) saturate(100%) invert(98%) sepia(3%) saturate(350%) hue-rotate(33deg) brightness(113%)
+            contrast(100%);
+        width: 14px;
     }
 }
