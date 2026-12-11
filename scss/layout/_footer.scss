@@ -1,3 +1,5 @@
+@use "../abstracts";
+
 .footer {
     background: var(--footer-bg-color);
     margin-top: 60px;
@@ -7,17 +9,30 @@
         display: grid;
         grid-template-columns: 2fr 1.3fr 1fr 1fr 1.5fr;
         gap: 60px;
+
+        @include abstracts.screen(lg) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    &__logo.logo {
+        margin-left: 0;
     }
 
     &__desc {
         margin-top: 30px;
         font-size: 1.5rem;
-        line-height: 1.4;
+        line-height: 1.5;
+
+        @include abstracts.screen(lg) {
+            width: min(450px, 100%);
+        }
     }
 
     &__help-text {
         margin-top: 40px;
         font-size: 1.4rem;
+        line-height: 1.5;
     }
 
     &__heading {
@@ -36,9 +51,14 @@
         font-size: 1.5rem;
         line-height: 1.4;
     }
-
     &__text {
-        color: #6e6d74;
+        @include abstracts.screen(lg) {
+            width: min(450px, 100%);
+        }
+    }
+    &__text,
+    &__copyright {
+        color: var(--footer-text-color);
     }
 
     &__link {
@@ -51,8 +71,7 @@
     }
 
     &__label {
-        padding-top: 8px;
-        margin-top: 8px;
+        margin-top: 20px;
         font-weight: 500;
     }
 
@@ -60,6 +79,14 @@
         padding: 16px 0;
         display: flex;
         gap: 10px;
+
+        @include abstracts.screen(xl) {
+            flex-direction: column;
+        }
+
+        @include abstracts.screen(lg) {
+            flex-direction: row;
+        }
     }
 
     &__input {
@@ -73,6 +100,17 @@
         &::placeholder {
             font-weight: 400;
         }
+        @include abstracts.screen(lg) {
+            width: 40%;
+        }
+
+        @include abstracts.screen(md) {
+            width: 50%;
+        }
+
+        @include abstracts.screen(sm) {
+            flex: 1;
+        }
     }
 
     &__bottom {
@@ -80,7 +118,17 @@
         display: flex;
         justify-content: space-between;
         align-items: center;
+
+        @include abstracts.screen(md) {
+            flex-direction: column;
+            gap: 40px;
+        }
     }
+
+    &__copyright {
+        font-size: 1.4rem;
+    }
+
     &__socials {
         display: flex;
         align-items: center;
