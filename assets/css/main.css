@@ -2108,6 +2108,8 @@ html.dark {
   font-weight: 500;
   border-radius: 6px;
   user-select: none;
+  display: flex;
+  align-items: center;
 }
 .btn + .btn {
   margin-left: 20px;

@@ -52,6 +52,9 @@
     border-radius: 6px;
     user-select: none;
 
+    display: flex;
+    align-items: center;
+
     + .btn {
         margin-left: 20px;
     }
