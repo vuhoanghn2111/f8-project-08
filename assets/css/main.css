@@ -1550,6 +1550,7 @@ html.dark {
 
 .footer {
   background: var(--footer-bg-color);
+  font-size: 1.4rem;
   margin-top: 60px;
   padding: 60px 0;
 }
@@ -1568,7 +1569,6 @@ html.dark {
 }
 .footer__desc {
   margin-top: 30px;
-  font-size: 1.5rem;
   line-height: 1.5;
 }
 @media (max-width: 991.98px) {
@@ -1591,7 +1591,6 @@ html.dark {
 }
 .footer__link, .footer__text {
   padding: 8px 0;
-  font-size: 1.5rem;
   line-height: 1.4;
 }
 @media (max-width: 991.98px) {
@@ -1647,6 +1646,7 @@ html.dark {
 @media (max-width: 767.98px) {
   .footer__input {
     width: 50%;
+    font-size: 1.6rem;
   }
 }
 @media (max-width: 575.98px) {
@@ -1666,9 +1666,6 @@ html.dark {
     gap: 40px;
   }
 }
-.footer__copyright {
-  font-size: 1.4rem;
-}
 .footer__socials {
   display: flex;
   align-items: center;
@@ -1684,6 +1681,12 @@ html.dark {
   display: flex;
   align-items: center;
   justify-content: center;
+}
+@media (max-width: 575.98px) {
+  .footer__social-link {
+    width: 42px;
+    height: 42px;
+  }
 }
 .footer__social-link--facebook {
   background: #4863a9;
@@ -1707,6 +1710,11 @@ html.dark {
 .footer__social-icon {
   filter: brightness(0) saturate(100%) invert(98%) sepia(3%) saturate(350%) hue-rotate(33deg) brightness(113%) contrast(100%);
   width: 14px;
+}
+@media (max-width: 575.98px) {
+  .footer__social-icon {
+    width: 18px;
+  }
 }
 
 .logo {
@@ -2312,7 +2320,7 @@ html.dark {
 }
 @media (max-width: 575.98px) {
   .filter__form-input {
-    font-size: 1.6rem;
+    font-size: 1.6rem !important;
   }
 }
 .filter__form-input-icon {

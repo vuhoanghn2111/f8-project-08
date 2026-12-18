@@ -2,6 +2,7 @@
 
 .footer {
     background: var(--footer-bg-color);
+    font-size: 1.4rem;
     margin-top: 60px;
     padding: 60px 0;
 
@@ -21,7 +22,6 @@
 
     &__desc {
         margin-top: 30px;
-        font-size: 1.5rem;
         line-height: 1.5;
 
         @include abstracts.screen(lg) {
@@ -48,7 +48,6 @@
     &__link,
     &__text {
         padding: 8px 0;
-        font-size: 1.5rem;
         line-height: 1.4;
     }
     &__text {
@@ -106,6 +105,7 @@
 
         @include abstracts.screen(md) {
             width: 50%;
+            font-size: 1.6rem;
         }
 
         @include abstracts.screen(sm) {
@@ -123,10 +123,6 @@
             flex-direction: column;
             gap: 40px;
         }
-    }
-
-    &__copyright {
-        font-size: 1.4rem;
     }
 
     &__socials {
@@ -147,6 +143,10 @@
         align-items: center;
         justify-content: center;
 
+        @include abstracts.screen(sm) {
+            width: 42px;
+            height: 42px;
+        }
         &--facebook {
             background: #4863a9;
         }
@@ -173,5 +173,8 @@
         filter: brightness(0) saturate(100%) invert(98%) sepia(3%) saturate(350%) hue-rotate(33deg) brightness(113%)
             contrast(100%);
         width: 14px;
+        @include abstracts.screen(sm) {
+            width: 18px;
+        }
     }
 }
