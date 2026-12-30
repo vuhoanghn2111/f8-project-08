@@ -54,9 +54,13 @@
 
     display: flex;
     align-items: center;
+    justify-content: center;
+    gap: 10px;
 
     + .btn {
-        margin-left: 20px;
+        &:not(.btn--no-margin) {
+            margin-left: 20px;
+        }
     }
 
     &--text {
