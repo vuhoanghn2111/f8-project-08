@@ -1,3 +1,5 @@
+@use "../abstracts";
+
 .auth {
     min-height: 100vh;
     display: flex;
@@ -8,11 +10,32 @@
     }
 
     &__intro {
+        position: relative;
         display: flex;
         flex-direction: column;
         justify-content: center;
         align-items: center;
         gap: 50px;
+
+        padding: 0 30px;
+
+        &-logo {
+            position: absolute;
+            top: 80px;
+            left: 50%;
+            translate: -50%;
+        }
+
+        &-next {
+            position: absolute;
+            bottom: 50px;
+            left: 50%;
+            translate: -50%;
+        }
+
+        &-img {
+            max-width: 100%;
+        }
 
         &-text {
             width: 412px;
@@ -27,6 +50,18 @@
 
     &__content {
         background: var(--auth-content-bg);
+
+        @include abstracts.screen(md) {
+            position: fixed;
+            inset: 0;
+            z-index: 1;
+            transition: translate 0.3s;
+            overflow-y: auto;
+
+            &.hide {
+                translate: 100%;
+            }
+        }
 
         &-inner {
             display: flex;

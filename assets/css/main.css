@@ -1489,6 +1489,11 @@ html.dark {
     margin-left: 0;
   }
 }
+.top-act__sign-up {
+  height: 40px !important;
+  padding: 0 8px !important;
+  font-size: 1.5rem !important;
+}
 .top-act__group {
   min-width: 50px;
   height: 50px;
@@ -2529,11 +2534,28 @@ html.dark {
   flex: 1;
 }
 .auth__intro {
+  position: relative;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   gap: 50px;
+  padding: 0 30px;
+}
+.auth__intro-logo {
+  position: absolute;
+  top: 80px;
+  left: 50%;
+  translate: -50%;
+}
+.auth__intro-next {
+  position: absolute;
+  bottom: 50px;
+  left: 50%;
+  translate: -50%;
+}
+.auth__intro-img {
+  max-width: 100%;
 }
 .auth__intro-text {
   width: 412px;
@@ -2545,6 +2567,18 @@ html.dark {
 }
 .auth__content {
   background: var(--auth-content-bg);
+}
+@media (max-width: 767.98px) {
+  .auth__content {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    transition: translate 0.3s;
+    overflow-y: auto;
+  }
+  .auth__content.hide {
+    translate: 100%;
+  }
 }
 .auth__content-inner {
   display: flex;
