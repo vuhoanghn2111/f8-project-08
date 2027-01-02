@@ -7,6 +7,17 @@
             align-items: center;
         }
     }
+    &__group:has(:invalid) &__text-input {
+        border-color: red;
+        background: rgba($color: red, $alpha: 0.08);
+    }
+    &__error {
+        text-align: left;
+        font-size: 1.4rem;
+        font-weight: 500;
+        margin-top: 10px;
+        color: red;
+    }
 
     &__text-input {
         display: flex;

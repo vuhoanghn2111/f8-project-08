@@ -2454,6 +2454,17 @@ html.dark {
   display: flex;
   align-items: center;
 }
+.form__group:has(:invalid) .form__text-input {
+  border-color: red;
+  background: rgba(255, 0, 0, 0.08);
+}
+.form__error {
+  text-align: left;
+  font-size: 1.4rem;
+  font-weight: 500;
+  margin-top: 10px;
+  color: red;
+}
 .form__text-input {
   display: flex;
   align-items: center;

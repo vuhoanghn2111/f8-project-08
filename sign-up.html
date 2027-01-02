@@ -34,7 +34,7 @@
                     The best of luxury brand values, high quality products, and innovative services
                 </p>
                 <button class="auth__intro-next d-none d-md-flex js-toggle" toggle-target="#auth-content">
-                    <img src="./assets/img/auth/intro-arrow.svg" alt="">
+                    <img src="./assets/img/auth/intro-arrow.svg" alt="" />
                 </button>
             </div>
             <!-- Content -->
@@ -50,16 +50,30 @@
                     <form action="./index-logined.html" class="form auth__form">
                         <div class="form__group">
                             <div class="form__text-input">
-                                <input type="email" name="" id="" placeholder="Email" class="form__input" />
+                                <input type="email" name="" id="" placeholder="Email" class="form__input" required />
                                 <img src="./assets/icons/message.svg" alt="" class="form__input-icon" />
+                                <img src="./assets/icons/form-error.svg" alt="" class="form__input-icon" />
                             </div>
+                            <p class="form__error">Email chưa hợp lệ</p>
                         </div>
 
                         <div class="form__group">
                             <div class="form__text-input">
-                                <input type="password" name="" id="" placeholder="Password" class="form__input" />
+                                <input
+                                    type="password"
+                                    name=""
+                                    id=""
+                                    placeholder="Password"
+                                    class="form__input"
+                                    required
+                                    minlength="6"
+                                />
                                 <img src="./assets/icons/lock.svg" alt="" class="form__input-icon" />
+                                <img src="./assets/icons/form-error.svg" alt="" class="form__input-icon" />
+
                             </div>
+                            <p class="form__error">Mật khẩu chưa hợp lệ</p>
+
                         </div>
 
                         <div class="form__group">
@@ -69,10 +83,16 @@
                                     name=""
                                     id=""
                                     placeholder="Confirm password"
+                                    required
+                                    minlength="6"
                                     class="form__input"
                                 />
                                 <img src="./assets/icons/lock.svg" alt="" class="form__input-icon" />
+                                <img src="./assets/icons/form-error.svg" alt="" class="form__input-icon" />
+
                             </div>
+                            <p class="form__error">Mật khẩu chưa hợp lệ</p>
+
                         </div>
 
                         <div class="form__group form__group--inline">
